@@ -1,6 +1,6 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Header from "./page/header";
+import Header from "./page/Header";
 import Home from "./page/Home";
 import About from "./page/About";
 import Rooms from "./page/Rooms";
